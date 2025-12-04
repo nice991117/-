@@ -1,0 +1,33 @@
+
+T0FF4 000:003 SEGGER J-Link V6.32i Log File (0017ms, 0020ms total)
+T0FF4 000:003 DLL Compiled: Jul 24 2018 15:19:55 (0017ms, 0020ms total)
+T0FF4 000:003 Logging started @ 2025-12-02 17:25 (0017ms, 0020ms total)
+T0FF4 000:020 JLINK_SetWarnOutHandler(...) (0000ms, 0020ms total)
+T0FF4 000:020 JLINK_OpenEx(...)
+Firmware: J-Link  V12 compiled Jun 5 2052 15:19:37
+Hardware: V12.00
+S/N: 230710031
+Feature(s): GDB, RDI, FlashBP, FlashDL, JFlash
+TELNET listener socket opened on port 19021WEBSRV 
+Starting webserver (0012ms, 0032ms total)
+T0FF4 000:020 WEBSRV Webserver running on local port 19080 (0012ms, 0032ms total)
+T0FF4 000:020   returns O.K. (0012ms, 0032ms total)
+T0FF4 000:032 JLINK_GetEmuCaps()  returns 0xB9FF7BBF (0000ms, 0032ms total)
+T0FF4 000:032 JLINK_TIF_GetAvailable(...) (0000ms, 0032ms total)
+T0FF4 000:032 JLINK_SetErrorOutHandler(...) (0000ms, 0032ms total)
+T0FF4 000:032 JLINK_ExecCommand("ProjectFile = "F:\DDDDDD\A328_C001_251128\0_Designed\A328_C001_002 - ¸±±¾\Projects\MDK-ARM\JLinkSettings.ini"", ...). Device "CORTEX-M0+" selected.  returns 0x00 (0006ms, 0038ms total)
+T0FF4 000:039 JLINK_ExecCommand("Device = MS32C001x4", ...). Device "CORTEX-M0+" selected.  returns 0x00 (0002ms, 0040ms total)
+T0FF4 000:041 JLINK_ExecCommand("DisableConnectionTimeout", ...).   returns 0x01 (0000ms, 0040ms total)
+T0FF4 000:041 JLINK_GetHardwareVersion()  returns 0x1D4C0 (0000ms, 0040ms total)
+T0FF4 000:041 JLINK_GetDLLVersion()  returns 63209 (0000ms, 0040ms total)
+T0FF4 000:041 JLINK_GetFirmwareString(...) (0000ms, 0040ms total)
+T0FF4 000:055 JLINK_GetDLLVersion()  returns 63209 (0000ms, 0040ms total)
+T0FF4 000:055 JLINK_GetCompileDateTime() (0000ms, 0040ms total)
+T0FF4 000:057 JLINK_GetFirmwareString(...) (0000ms, 0040ms total)
+T0FF4 000:059 JLINK_GetHardwareVersion()  returns 0x1D4C0 (0000ms, 0040ms total)
+T0FF4 000:067 JLINK_TIF_Select(JLINKARM_TIF_SWD)  returns 0x00 (0001ms, 0041ms total)
+T0FF4 000:068 JLINK_SetSpeed(5000) (0000ms, 0041ms total)
+T0FF4 000:068 JLINK_GetId() >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF> >0x10B TIF> >0x10F TIF>  returns 0x00000000 (0922ms, 0963ms total)
+T0FF4 001:807 JLINK_Close() (0012ms, 0975ms total)
+T0FF4 001:807  (0012ms, 0975ms total)
+T0FF4 001:807 Closed (0012ms, 0975ms total)

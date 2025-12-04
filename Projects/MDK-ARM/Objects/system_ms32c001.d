@@ -1,0 +1,9 @@
+.\objects\system_ms32c001.o: ..\Src\system_ms32c001.c
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\ms32c0xx.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\ms32c001x4.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Include\core_cm0plus.h
+.\objects\system_ms32c001.o: C:\Keil_ARM\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Include\core_cmInstr.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Include\cmsis_armcc.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Include\core_cmFunc.h
+.\objects\system_ms32c001.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\system_ms32c0xx.h

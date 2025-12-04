@@ -1,0 +1,10 @@
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\MS32C001_HAL_Driver\Src\ms32c001_ll_exti.c
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\MS32C001_HAL_Driver\Inc\ms32c001_ll_exti.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\ms32c0xx.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\ms32c001x4.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Include\core_cm0plus.h
+.\objects\ms32c001_ll_exti.o: C:\Keil_ARM\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Include\core_cmInstr.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Include\cmsis_armcc.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Include\core_cmFunc.h
+.\objects\ms32c001_ll_exti.o: ..\..\Drivers\CMSIS\Device\MS32C0xx\Include\system_ms32c0xx.h
